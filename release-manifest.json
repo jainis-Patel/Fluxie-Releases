@@ -1,22 +1,22 @@
 {
-  "version": "1.0.8",
-  "releaseTag": "v1.0.8",
+  "version": "1.0.9",
+  "releaseTag": "v1.0.9",
   "channel": "stable",
-  "releaseDate": "2026-12-19T02:39:40Z",
+  "releaseDate": "2026-12-19T22:24:05Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.0.8",
-  "summary": "• **Offline Speech & Voice Conditioning**: Adds offline speech recognition support (`OfflineSpeech`, `OfflineSpeechSession`, `RawVoiceCapture`, `VoiceConditioner`, `VoiceAudioClient`, and `SpeechChoice`), improved microphone settings, and refined voice session handling.\n• **Lyrics Stage Chat Enhancements**: Adds chat attachments, richer interactive chat thread controls, refreshed card renderers, message classification improvements, and updated scene effects.\n• **Repository & Auto-Update Fixes**: Includes updated `jainis-Patel/Fluxie` and `jainis-Patel/Fluxie-Releases` endpoints with backwards-compatible trust checks for seamless upgrades.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.0.9",
+  "summary": "• **New Droplets & Widgets**: Adds **Eye Break**, **Habits**, **Port Radar**, and **Screen Watch** widgets with dedicated services, settings toggles, and expanded island navigation.\n• **Custom Skinned 3D Pets**: Adds custom skinned 3D models and textures for Dog and Dragon pets (`Pet3DCustomModels`, `Pet3DSkinnedModel`), upgraded `VirtualPet3DControl`, and updated Pet Sanctuary and Settings panels.\n• **Multilingual Voice Dictation & Whisper.net**: Adds `Whisper.net` support alongside Gemini/offline dictation, multilingual language policy, transcript documents, retry buffers, diagnostics, voice comparison/check tools, and new Voice Settings tabs.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.8/DynamicIsland-Setup.exe",
-      "sha256": "81d2c9599cc4d312a3d9cf8a10c1cac1469bb040d890cb1450e690112df54a70",
-      "sizeBytes": 106342983
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.9/DynamicIsland-Setup.exe",
+      "sha256": "49829d5be5ad65807ab995a61ff4d49cc4a7261a93dddcd09cc4ff9fffec9b45",
+      "sizeBytes": 110632869
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.8/DynamicIsland-Portable.zip",
-      "sha256": "6c4702325429d87d1a8c5b65a557586c0b7424988c912112088988269c402458",
-      "sizeBytes": 106553215
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.0.9/DynamicIsland-Portable.zip",
+      "sha256": "4f71e4fb47462d664d03f756c307cb1d5ce351f053507798ebb84c834943071c",
+      "sizeBytes": 110861164
     }
   }
 }
