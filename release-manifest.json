@@ -1,22 +1,22 @@
 {
-  "version": "1.1.0",
-  "releaseTag": "v1.1.0",
+  "version": "1.2.0",
+  "releaseTag": "v1.2.0",
   "channel": "stable",
-  "releaseDate": "2026-12-20T15:40:34Z",
+  "releaseDate": "2026-12-21T19:06:22Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.1.0",
-  "summary": "• **Voice Agent, Live Drafts & Screen Guidance**: Adds `VoiceRuntimeService`, `VoiceAgentPlanner`, `VoiceTaskRunner`, live dictation drafts (`DictationDraftWorker`), screen capture/UIA snapshots (`ScreenCaptureService`, `UiaSnapshotService`, `ScreenGuide`), `ScreenAnnotationOverlay`, and a dedicated `VoiceSettingsPanel` with ambient/revision controls and improved model ranking.\n• **Lyrics Stage Chat & TimeWarp Overhaul**: Adds `ChatMediaFetchService` and `ChatMotionRig`, significantly upgraded chat card renderers, message classification, scene effects, attachment handling, and a refreshed `TimeWarpScene`.\n• **Reliability & Deep Audit Fixes**: Includes Pass 2 & Pass 3 audit fixes across `IslandWindow`, `ClipboardHistoryService`, `DownloadTrackerService`, `MeetingModeService`, `WeatherService`, `VoiceMemoService`, `NotesView`, `NotificationsView`, and new self-tests.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.2.0",
+  "summary": "• **Voice Safety, Approvals & Accuracy**: Adds command confirmation modes, verified pending approvals, intent validation, reply parsing, speech event tracking, recognition evidence scoring, live volume control, and local phrase retry (`LocalPhraseRetry`, `VoiceSettingsPanel.Retry`).\n• **Lyrics Stage Chat Style v4**: Major visual and interaction upgrade across `ChatCardRenderers`, `ChatSceneFx`, `ChatThreadScene`, attachments, and `LyricsStageWindow.Chat`.\n• **Settings & Widget Usability Overhaul**: Adds `DockToolCatalog`, expanded `SettingsSearchIndex`, refreshed `SettingsView` and settings panels, upgraded `ClipboardView` & `ShelfView`/`DropShelfService`, improved `DesktopWidgetWindow` reliability, and refined `WidgetsGalleryView`.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.1.0/DynamicIsland-Setup.exe",
-      "sha256": "e196dcabd6356f69514042ddafd2c6ef63d18730d1ce6c26e8be2ecd978ba615",
-      "sizeBytes": 111186847
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.2.0/DynamicIsland-Setup.exe",
+      "sha256": "8faeaa695a2684339e62846f14d8d9b314f676d9e0f41c41981699acd83c4e0b",
+      "sizeBytes": 111727686
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.1.0/DynamicIsland-Portable.zip",
-      "sha256": "71881a8e15f3aaf7fab17b1aa308f468f9a6a53add0cb618c45c07b672b54292",
-      "sizeBytes": 111416159
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.2.0/DynamicIsland-Portable.zip",
+      "sha256": "0729676e65aae7f7486fd6213c41b825f48cbe5f9935b4901d9ecf7ff9983a74",
+      "sizeBytes": 111947578
     }
   }
 }
