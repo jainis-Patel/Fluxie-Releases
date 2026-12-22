@@ -1,22 +1,22 @@
 {
-  "version": "1.2.0",
-  "releaseTag": "v1.2.0",
+  "version": "1.2.1",
+  "releaseTag": "v1.2.1",
   "channel": "stable",
-  "releaseDate": "2026-12-21T19:06:22Z",
+  "releaseDate": "2026-12-22T20:03:24Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.2.0",
-  "summary": "• **Voice Safety, Approvals & Accuracy**: Adds command confirmation modes, verified pending approvals, intent validation, reply parsing, speech event tracking, recognition evidence scoring, live volume control, and local phrase retry (`LocalPhraseRetry`, `VoiceSettingsPanel.Retry`).\n• **Lyrics Stage Chat Style v4**: Major visual and interaction upgrade across `ChatCardRenderers`, `ChatSceneFx`, `ChatThreadScene`, attachments, and `LyricsStageWindow.Chat`.\n• **Settings & Widget Usability Overhaul**: Adds `DockToolCatalog`, expanded `SettingsSearchIndex`, refreshed `SettingsView` and settings panels, upgraded `ClipboardView` & `ShelfView`/`DropShelfService`, improved `DesktopWidgetWindow` reliability, and refined `WidgetsGalleryView`.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.2.1",
+  "summary": "• **Executable Display Name Fix**: Sets `<AssemblyTitle>Fluxie</AssemblyTitle>` so Windows Task Manager, Startup Apps, and file Properties show **Fluxie** instead of `DynamicIsland`.\n• **Voice NOCA, Controllers & Speech Upgrades**: Adds NOCA support, native controllers & verification, semantic target resolution, installed app resolver, shared voice capture, VAD & phrase endpointing, English evidence scoring, dictation revision service, model discovery/eligibility, and expanded Voice Settings controls.\n• **Desktop Widgets & Placement Polish**: Refinements across `DesktopWidgetWindow`, `WidgetsGalleryView`, and `IslandWindow.Placement` / `IslandWindow.Interop`.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.2.0/DynamicIsland-Setup.exe",
-      "sha256": "8faeaa695a2684339e62846f14d8d9b314f676d9e0f41c41981699acd83c4e0b",
-      "sizeBytes": 111727686
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.2.1/DynamicIsland-Setup.exe",
+      "sha256": "f602225030fb38f89b6bfdbe4579b9f438ff0cc49423193f22637eb962481504",
+      "sizeBytes": 112268392
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.2.0/DynamicIsland-Portable.zip",
-      "sha256": "0729676e65aae7f7486fd6213c41b825f48cbe5f9935b4901d9ecf7ff9983a74",
-      "sizeBytes": 111947578
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.2.1/DynamicIsland-Portable.zip",
+      "sha256": "e04534d2add171d7628170768a53385dc6fe6647aa78037ee7593c5c4feefbf9",
+      "sizeBytes": 112492020
     }
   }
 }
