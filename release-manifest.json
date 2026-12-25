@@ -1,22 +1,22 @@
 {
-  "version": "1.4.0",
-  "releaseTag": "v1.4.0",
+  "version": "1.4.1",
+  "releaseTag": "v1.4.1",
   "channel": "stable",
-  "releaseDate": "2026-12-25T15:57:02Z",
+  "releaseDate": "2026-12-25T18:57:14Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.4.0",
-  "summary": "• **3D Pets & Living Themes Overhaul**: Major upgrades to `Pet3DMeshBuilder`, `Pet3DSkinnedModel`, `Pet3DSpeciesFactory`, `Pet3DTextureBakery`, `VirtualPet3DControl`, `PetRunController`, `PetSanctuaryView`, `PetSettingsPanel`, and `IslandNatureThemeControl`.\n• **Signed Update Manifests & Hardened File Pipeline**: Adds RSA-PSS manifest signing & embedded public key verification (`UpdatePublisher`, `UpdateManagerService`), hardened `DropShelfService` & `FileActionPipeline`, bounded `TerminalOutputBuffer`, and `PhoneBridgeView` updates.\n• **Website Admin Panel Redesign**: Refreshes `website/stats.html`, `stats.css`, and all modular `stats/*.js` views with a shared `stats/ui.js` helper and new `admin-panel.test.js` tests.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.4.1",
+  "summary": "• **Standalone Settings Window & Layout Refresh**: Adds `SettingsWindow` with a refreshed `SettingsView` layout and smoother navigation between settings and the island.\n• **Animation, Living Themes & Interaction Polish**: Refines `IslandWindow.Animation`, `IslandWindow.LivingThemes`, `IslandWindow.Navigation`, `IslandWindow.Placement`, `CursorTracker`, `FullscreenWatcher`, and `IslandStateMachine`.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.4.0/DynamicIsland-Setup.exe",
-      "sha256": "dcaa4859dc90d2998b0a2cd4eea5f9a60a43f18236791086c506ed7d43b8ff8c",
-      "sizeBytes": 112683535
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.4.1/DynamicIsland-Setup.exe",
+      "sha256": "c16645f2c4daae57722df8d639a02bb4fb907ae1735b3e7cf7d932e86c15ff83",
+      "sizeBytes": 112713816
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.4.0/DynamicIsland-Portable.zip",
-      "sha256": "89f48dca7837301bb34d2d63bfd3289fa74f85b0327a33f5dfb439b0eb9fd0d4",
-      "sizeBytes": 112920977
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.4.1/DynamicIsland-Portable.zip",
+      "sha256": "b5526b4d897c3bdbb9d86c17f74c51b40eee88e21c7563831876db3d7ddb1b33",
+      "sizeBytes": 112942210
     }
   }
 }
