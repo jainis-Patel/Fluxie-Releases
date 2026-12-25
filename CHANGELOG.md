@@ -1,8 +1,13 @@
 # Changelog
 
 
+
+## [v1.4.0] - 2026-12-25
+- Published Windows x64 installer, portable archive, and signed SHA-256 manifest for Fluxie v1.4.0 (`stable`).
+
 ## [v1.3.2] - 2026-12-24
 - Published Windows x64 installer, portable archive, and signed SHA-256 manifest for Fluxie v1.3.2 (`stable`).
 
 [Supported Windows downloads](https://github.com/jainis-Patel/Fluxie-Releases/releases) appear here after release verification. Earlier builds are archived.
+
 
