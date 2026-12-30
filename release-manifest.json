@@ -1,22 +1,22 @@
 {
-  "version": "1.7.0",
-  "releaseTag": "v1.7.0",
+  "version": "1.8.1",
+  "releaseTag": "v1.8.1",
   "channel": "stable",
-  "releaseDate": "2026-12-27T17:42:25Z",
+  "releaseDate": "2026-12-30T02:42:29Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.7.0",
-  "summary": "• **Full-Screen Lyrics Stage Polish**: Refines all Lyrics Stage scenes (including YouTube Cinema, Chat Thread, TimeWarp, Kinetic Wall, and Constellation), adds cleaner label layout and live stage previews, and refreshes the Style Gallery.\n• **Widget & Everyday App Polish**: Upgrades usability and visual consistency across Activity Inspector, Audio, Calculator, Calendar & Tasks, Capture Studio, Converter, Eye Break, Habits, Mirror, Notes, Peripherals, Port Radar, Screen Watch, and Termi-Notch.\n• **Phone Bridge & Live Activity Reliability**: Improves Phone Bridge event syncing, live activity IPC, AI prompt hooks, window placement, and expands automated self-tests.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.8.1",
+  "summary": "• **Voice Wake-Word & Input Gain**: Adds wake-word detection (`VoiceWakeWord`), configurable voice input gain (`VoiceInputGain`), and improved speech recognition, microphone handling, and voice session stability.\n• **Security & Reliability Audit Fixes**: Hardens Voice typing & screen-data handling against unsafe fallbacks and prompt injection, fails closed on hook bridge errors, validates installer/uninstaller paths so only Fluxie-owned files are removed, keeps update backups until startup succeeds, flushes pending data and resets Night Light on shutdown, and fixes Drop Shelf ZIP and Liquid Glass deadlock bugs.\n• **Companion & Pet Sanctuary Polish**: Refreshes the Pet Sanctuary, Companion Actions popover, Pet settings panel, and floating pet window, adds context-aware companion reactions, and improves 3D pet motion and rendering with expanded automated checks.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.7.0/DynamicIsland-Setup.exe",
-      "sha256": "31e1c2470b6d0bc5d6fd2fd8f94da6b44cdfeea1496c3acb2b362a8ce2bc0680",
-      "sizeBytes": 113614638
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.8.1/DynamicIsland-Setup.exe",
+      "sha256": "1ea6a8d4814a7d21a20f675e5816685d6957b8f4b6b3b2486109119f8a7946ba",
+      "sizeBytes": 113861825
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.7.0/DynamicIsland-Portable.zip",
-      "sha256": "c8b5416d1d0e71b60658c0ad60e8f2ea7bb5592125187df0127b3307da369bfd",
-      "sizeBytes": 113846301
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.8.1/DynamicIsland-Portable.zip",
+      "sha256": "f0f111da1ef25abdefbe0a3eecdcb093455e08e4a64a8f4f17f1b2fc50cda957",
+      "sizeBytes": 114090644
     }
   }
 }
