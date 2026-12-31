@@ -1,22 +1,22 @@
 {
-  "version": "1.8.1",
-  "releaseTag": "v1.8.1",
+  "version": "1.9.1",
+  "releaseTag": "v1.9.1",
   "channel": "stable",
-  "releaseDate": "2026-12-30T02:42:29Z",
+  "releaseDate": "2026-12-31T19:07:42Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.8.1",
-  "summary": "• **Voice Wake-Word & Input Gain**: Adds wake-word detection (`VoiceWakeWord`), configurable voice input gain (`VoiceInputGain`), and improved speech recognition, microphone handling, and voice session stability.\n• **Security & Reliability Audit Fixes**: Hardens Voice typing & screen-data handling against unsafe fallbacks and prompt injection, fails closed on hook bridge errors, validates installer/uninstaller paths so only Fluxie-owned files are removed, keeps update backups until startup succeeds, flushes pending data and resets Night Light on shutdown, and fixes Drop Shelf ZIP and Liquid Glass deadlock bugs.\n• **Companion & Pet Sanctuary Polish**: Refreshes the Pet Sanctuary, Companion Actions popover, Pet settings panel, and floating pet window, adds context-aware companion reactions, and improves 3D pet motion and rendering with expanded automated checks.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.9.1",
+  "summary": "• **Pet Presence, Flip Motion & Speech Bubble Overhaul**: Adds `PetPresenceStateMachine`, `PetFlipMotion`, per-reminder wellness toggles, improved `PetFloatWindow` & `PetSpeechBubbleWindow`, and upgraded `WidgetsGalleryView` / `DesktopWidgetWindow`.\n• **Botanical Living Themes & Notifications Refresh**: Adds Autumn Maple, Sakura Drift, and Twilight Wisteria botanical renderers (`Core/Botanical/`) with upgraded Living Themes, Flora, Appearance settings, Notifications view, and system tray menu.\n• **Shared Icons, Performance & Windows Share Polish**: Adds centralized `AppIcon` / `AppIcons`, refines `WindowsShareService`, `DownloadTrackerService`, `PowerPlanService`, and `PrivacyIndicatorService`, and fixes the `IslandShapeTable` idle-width self-test.\n• **macOS Native Preview Parity**: Aligns macOS clock, notification, vinyl disc, calculator, pet, productivity, sound, device, and `FileStudio` views with Windows.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.8.1/DynamicIsland-Setup.exe",
-      "sha256": "1ea6a8d4814a7d21a20f675e5816685d6957b8f4b6b3b2486109119f8a7946ba",
-      "sizeBytes": 113861825
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.1/DynamicIsland-Setup.exe",
+      "sha256": "03d5aa7c04dd3bcdb4c635b78de933d27be51dac314e1ad8e8d6c311dfd1d084",
+      "sizeBytes": 114165396
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.8.1/DynamicIsland-Portable.zip",
-      "sha256": "f0f111da1ef25abdefbe0a3eecdcb093455e08e4a64a8f4f17f1b2fc50cda957",
-      "sizeBytes": 114090644
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.1/DynamicIsland-Portable.zip",
+      "sha256": "6c0c1548d325e393b1292d2357d6bb9f8f1e113398b6dd75a90d28c56181088f",
+      "sizeBytes": 114402768
     }
   }
 }
