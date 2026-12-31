@@ -1,22 +1,22 @@
 {
-  "version": "1.9.1",
-  "releaseTag": "v1.9.1",
+  "version": "1.9.2",
+  "releaseTag": "v1.9.2",
   "channel": "stable",
-  "releaseDate": "2026-12-31T19:07:42Z",
+  "releaseDate": "2026-12-31T19:11:16Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.9.1",
-  "summary": "• **Pet Presence, Flip Motion & Speech Bubble Overhaul**: Adds `PetPresenceStateMachine`, `PetFlipMotion`, per-reminder wellness toggles, improved `PetFloatWindow` & `PetSpeechBubbleWindow`, and upgraded `WidgetsGalleryView` / `DesktopWidgetWindow`.\n• **Botanical Living Themes & Notifications Refresh**: Adds Autumn Maple, Sakura Drift, and Twilight Wisteria botanical renderers (`Core/Botanical/`) with upgraded Living Themes, Flora, Appearance settings, Notifications view, and system tray menu.\n• **Shared Icons, Performance & Windows Share Polish**: Adds centralized `AppIcon` / `AppIcons`, refines `WindowsShareService`, `DownloadTrackerService`, `PowerPlanService`, and `PrivacyIndicatorService`, and fixes the `IslandShapeTable` idle-width self-test.\n• **macOS Native Preview Parity**: Aligns macOS clock, notification, vinyl disc, calculator, pet, productivity, sound, device, and `FileStudio` views with Windows.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.9.2",
+  "summary": "• **macOS Preview Release & Website Downloads**: Fixes the macOS Swift build (`CaptureStudioView` call in `IslandView.swift`), publishes `Fluxie-macOS.zip` (plus SHA-256) directly to `Fluxie-Releases`, and adds a **macOS Preview** download section to the website.\n• **Pet Presence, Flip Motion & Speech Bubble Overhaul**: Adds `PetPresenceStateMachine`, `PetFlipMotion`, per-reminder wellness toggles, improved `PetFloatWindow` & `PetSpeechBubbleWindow`, and upgraded `WidgetsGalleryView` / `DesktopWidgetWindow`.\n• **Botanical Living Themes & Notifications Refresh**: Adds Autumn Maple, Sakura Drift, and Twilight Wisteria botanical renderers (`Core/Botanical/`) with upgraded Living Themes, Flora, Appearance settings, Notifications view, and system tray menu.\n• **Shared Icons, Performance & Windows Share Polish**: Adds centralized `AppIcon` / `AppIcons`, refines `WindowsShareService`, `DownloadTrackerService`, `PowerPlanService`, and `PrivacyIndicatorService`, and fixes the `IslandShapeTable` idle-width self-test.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.1/DynamicIsland-Setup.exe",
-      "sha256": "03d5aa7c04dd3bcdb4c635b78de933d27be51dac314e1ad8e8d6c311dfd1d084",
-      "sizeBytes": 114165396
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.2/DynamicIsland-Setup.exe",
+      "sha256": "b69160bfb3e97f36cda6650fe3eca449b7557530d839fbf2bba5c3eb95bfdf6e",
+      "sizeBytes": 114162965
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.1/DynamicIsland-Portable.zip",
-      "sha256": "6c0c1548d325e393b1292d2357d6bb9f8f1e113398b6dd75a90d28c56181088f",
-      "sizeBytes": 114402768
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.2/DynamicIsland-Portable.zip",
+      "sha256": "e69fb448ccca42e41ea1fa6ba70282bcdfd7e868a766b514b22ff4f06c0ae6a1",
+      "sizeBytes": 114401718
     }
   }
 }
