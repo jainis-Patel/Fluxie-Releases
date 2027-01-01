@@ -1,22 +1,22 @@
 {
-  "version": "1.9.2",
-  "releaseTag": "v1.9.2",
+  "version": "1.10.0",
+  "releaseTag": "v1.10.0",
   "channel": "stable",
-  "releaseDate": "2026-12-31T19:14:33Z",
+  "releaseDate": "2027-01-01T17:26:19Z",
   "minWindowsBuild": "10.0.19041.0",
-  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.9.2",
-  "summary": "• **macOS Preview Release & Website Downloads**: Fixes the macOS Swift build (`CaptureStudioView` call in `IslandView.swift`), publishes `Fluxie-macOS.zip` (plus SHA-256) directly to `Fluxie-Releases`, and adds a **macOS Preview** download section to the website.\n• **Pet Presence, Flip Motion & Speech Bubble Overhaul**: Adds `PetPresenceStateMachine`, `PetFlipMotion`, per-reminder wellness toggles, improved `PetFloatWindow` & `PetSpeechBubbleWindow`, and upgraded `WidgetsGalleryView` / `DesktopWidgetWindow`.\n• **Botanical Living Themes & Notifications Refresh**: Adds Autumn Maple, Sakura Drift, and Twilight Wisteria botanical renderers (`Core/Botanical/`) with upgraded Living Themes, Flora, Appearance settings, Notifications view, and system tray menu.\n• **Shared Icons, Performance & Windows Share Polish**: Adds centralized `AppIcon` / `AppIcons`, refines `WindowsShareService`, `DownloadTrackerService`, `PowerPlanService`, and `PrivacyIndicatorService`, and fixes the `IslandShapeTable` idle-width self-test.",
+  "changelogUrl": "https://github.com/jainis-Patel/Fluxie-Releases/releases/tag/v1.10.0",
+  "summary": "• **macOS Preview App Expansion**: Adds `TermiView`, `ClipboardColor`, `ConsoleOutput`, `NotificationInbox`, Activity Inspector preview, shared capsule controls, local OCR in Capture Studio & Watchdog, and upgraded Port Radar, System HUD, Mirror, Music Player, Phone Bridge, Shelf, and Pet views.\n• **Windows Reliability, Liquid Glass & Voice Polish**: Hardens Liquid Glass backdrop rendering (`GlassRenderer`, `VisualBackdrop`, `DesktopCaptureBackdrop`), Phone Bridge LAN sync, Live Activity IPC, Voice/Speech & NOCA sessions, Botanical themes, and installer scripts.\n• **Website & Admin Console Hardening**: Refines API endpoints, stats console modules, changelog loader, pet-return styling, and site integrity checks.",
   "isCritical": false,
   "downloads": {
     "installer": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.2/DynamicIsland-Setup.exe",
-      "sha256": "7251ec8aa4498f6fd1c4c5edf423a9d2436e52ac98ba8fa6e2979be2486279a2",
-      "sizeBytes": 114162901
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.10.0/DynamicIsland-Setup.exe",
+      "sha256": "7bb84384aa070948303439621cbecb16afe75ac15dad0664855e2b4eeb8e8e77",
+      "sizeBytes": 114189905
     },
     "portable": {
-      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.9.2/DynamicIsland-Portable.zip",
-      "sha256": "47f992182c09eeaf8f60a09528192ad80917e6dcc7f5be373778332ced4f74f0",
-      "sizeBytes": 114402644
+      "url": "https://github.com/jainis-Patel/Fluxie-Releases/releases/download/v1.10.0/DynamicIsland-Portable.zip",
+      "sha256": "6b3452763f1d7ee439ccc69ecb99c2d26d11ff849d3eb4ccf92f9b52a2ce85a4",
+      "sizeBytes": 114434158
     }
   }
 }
